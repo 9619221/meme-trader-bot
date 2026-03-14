@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.log
+*.json
+!requirements.txt
+!package.json
+.venv/
+venv/
